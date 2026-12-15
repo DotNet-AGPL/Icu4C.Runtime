@@ -221,6 +221,12 @@ test projects consume it.
   dotnet nuget push "*.nupkg" --api-key <KEY> --source https://api.nuget.org/v3/index.json
   ```
 
+## 交流
+
+扫码加微信（添加时请备注 Icu4C.Runtime）：
+
+<img src="docs/images/wechat-xh.png" alt="微信二维码" width="240" />
+
 ## License
 
 - This project (`Icu4C.Runtime` build scripts, targets, and packaging) is licensed under the
